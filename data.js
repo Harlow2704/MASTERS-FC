@@ -20,8 +20,7 @@ const D = {
     social:{Facebook:"#", X:"#", Instagram:"#"}
   },
   photos:PH,
-  // Public CSV export used for read-only fixtures/results sync. The spreadsheet must be publicly accessible.
-  sheetUrl:"https://docs.google.com/spreadsheets/d/1ddPSYfSMf4D4lcgfR9B3rttCkb9Wov7cqE9MOemomsw/export?format=csv&gid=0",
+  sheetUrl:"",
   results:[
     {d:"2026-11-22",opp:"LUANAR Mitundu FC",ha:"A",gf:1,ga:2,v:"Dedza Stadium",c:"League"},
     {d:"2026-08-09",opp:"Civo Service United",ha:"H",gf:1,ga:0,v:"Nankhaka Stadium, Lilongwe",c:"League"},
@@ -29,18 +28,7 @@ const D = {
     {d:"2026-05-11",opp:"LUANAR Mitundu FC",ha:"H",gf:2,ga:0,v:"Home",c:"League"},
     {d:"2026-04-26",opp:"Chitipa United",ha:"H",gf:1,ga:0,v:"Home",c:"League"}
   ],
-  // Fallback 2026/27 fixtures. The Google Sheet can replace these whenever sync succeeds.
-  upcoming:[
-    {d:"2026-12-05",opp:"Creck Sporting",ha:"A",v:"TBC",t:"15:00",c:"FDH Bank Premiership"},
-    {d:"2026-12-12",opp:"Silver Strikers",ha:"H",v:"TBC",t:"14:30",c:"FDH Bank Premiership"},
-    {d:"2026-12-19",opp:"Kamuzu Barracks",ha:"A",v:"TBC",t:"14:30",c:"FDH Bank Premiership"},
-    {d:"2027-01-03",opp:"Moyale Barracks",ha:"H",v:"TBC",t:"14:30",c:"FDH Bank Premiership"},
-    {d:"2027-01-16",opp:"Mighty Wanderers",ha:"H",v:"TBC",t:"14:30",c:"FDH Bank Premiership"},
-    {d:"2027-01-24",opp:"Civo United",ha:"A",v:"TBC",t:"14:30",c:"FDH Bank Premiership"},
-    {d:"2027-01-31",opp:"MAFCO",ha:"H",v:"TBC",t:"14:30",c:"FDH Bank Premiership"},
-    {d:"2027-02-06",opp:"Blue Eagles",ha:"A",v:"TBC",t:"14:30",c:"FDH Bank Premiership"},
-    {d:"2027-02-20",opp:"Red Lions",ha:"H",v:"TBC",t:"14:30",c:"FDH Bank Premiership"}
-  ],
+  upcoming:[],
   squad:[
     {name:"Williams",number:1,role:"Goalkeeper"},{name:"Mpirisi",number:8,role:"Midfielder"},
     {name:"Saidi",number:9,role:"Forward"},{name:"Ali",number:10,role:"Midfielder"},
@@ -72,11 +60,11 @@ const D = {
     {name:"Francis Songo",role:"Youth Director",photo:""}
   ],
   news:[
-    {d:"2026-11-22",cat:"Match Report",t:"Red card turns the tide as Mitundu come from behind",b:"Masters FC went ahead at Dedza Stadium through Luke Chima in the 48th minute, set up by Hassan Kaj[...]",u:"https://www.nyasatimes.com/red-card-turns-the-tide-as-mitundu-come-from-behind/"},
-    {d:"2026-10-16",cat:"Community",t:"Masters FC partner with Chibiso Motors to train players for life after football",b:"Eligible players will receive three months of practical automotive training in a club partnership.",u:""},
-    {d:"2026-08-09",cat:"Match Report",t:"Narrow win over Civo Service lifts Masters FC into the top five",b:"A 1–0 victory at Nankhaka Stadium in Lilongwe moved Masters FC into the top five of the Premiership.",u:""},
-    {d:"2026-07-01",cat:"Player Spotlight",t:"Hastings Ndau scores the Premiership's first hat-trick",b:"The 21-year-old winger was named Man of the Match.",u:""},
-    {d:"2026-09-01",cat:"Transfers",t:"Masters FC confirm signings of Khuda Muyaba and Mike Mkwate",b:"The club announced both signings; the date shown is approximate and should be confirmed.",u:""}
+    {d:"2026-11-22",cat:"Match Report",t:"Red card turns the tide as Mitundu come from behind",b:"Masters FC went ahead at Dedza Stadium through Luke Chima in the 48th minute, set up by Hassan Kajoke, before LUANAR Mitundu FC completed a comeback after Masters were reduced to ten men.",img:"mitundu.jpg",u:""},
+    {d:"2026-10-16",cat:"Community",t:"Masters FC partner with Chibiso Motors to train players for life after football",b:"Eligible players will receive three months of practical automotive training in a club partnership designed to prepare them for life after football.",img:"team.jpg",u:""},
+    {d:"2026-08-09",cat:"Match Report",t:"Narrow win over Civo Service lifts Masters FC into the top five",b:"A 1–0 victory at Nankhaka Stadium in Lilongwe moved Masters FC into the top five of the FDH Bank Premiership.",img:"match-1.jpg",u:""},
+    {d:"2026-07-01",cat:"Player Spotlight",t:"Hastings Ndau scores the Premiership's first hat-trick",b:"The 21-year-old winger was named Man of the Match after scoring a hat-trick for Masters FC.",img:"action-player.jpg",u:""},
+    {d:"2026-09-01",cat:"Transfers",t:"Masters FC confirm signings of Khuda Muyaba and Mike Mkwate",b:"The club announced both signings; the date shown is approximate and should be confirmed.",img:"team.jpg",u:""}
   ],
   about:[
     "Masters FC entered Malawi's top flight after taking over the trading rights of NDL side Baka City, according to published reports. Please confirm this history with the club.",
