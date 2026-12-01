@@ -1,2 +1,1 @@
-// Temporary homepage stats trial; remove or change this assignment to revert.
-D.stats = [["2026/27", "Season"]];
+// Stats trial disabled. Homepage statistics remain empty in data.js (stats: []).
