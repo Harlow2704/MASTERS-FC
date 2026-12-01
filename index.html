@@ -11,6 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="data.js" defer></script>
+  <script src="fixtures.js" defer></script>
   <script src="crest.js" defer></script>
   <script src="app.js" defer></script>
 </head>
@@ -24,7 +25,8 @@
       <nav id="nav" class="main-nav" aria-label="Main navigation"></nav>
     </div>
   </header>
-<main id="app" tabindex="-1"><div class="container loading">Loading Masters FC…</div></main>
+  <div class="ticker" id="tick" aria-label="Recent results"></div>
+  <main id="app" tabindex="-1"><div class="container loading">Loading Masters FC…</div></main>
   <footer class="site-footer"><div class="container footer-inner" id="foot"></div></footer>
   <dialog id="dlg" aria-labelledby="dialog-title"></dialog>
   <input type="file" id="pf" accept="image/*" hidden>
